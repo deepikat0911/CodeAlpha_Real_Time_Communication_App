@@ -284,4 +284,43 @@ http://localhost:5173
 - Environment variable management
 - Input validation
 - Database access security
-- CORS
+- CORS configuration
+- File upload validation
+
+---
+
+## 🎯 Project Objective
+
+The objective of SyncSpace is to develop a unified real-time communication platform that simplifies online meetings and collaboration. It integrates video conferencing, messaging, screen sharing, file sharing, and digital whiteboarding into a single full-stack web application.
+
+This project demonstrates practical knowledge of frontend development, backend engineering, REST API development, relational database management, WebRTC, Socket.IO, and cloud deployment.
+
+---
+
+## 🚀 Future Enhancements
+
+- Meeting recording
+- Background blur
+- Meeting scheduling
+- Push notifications
+- Advanced collaboration tools
+- End-to-end encryption
+
+---
+
+## 👩‍💻 Internship Details
+
+**Internship:** CodeAlpha Full Stack Development Internship
+
+**Domain:** Full Stack Development
+
+**Task:** Task 4 – Real-Time Communication App
+
+**Project Name:** SyncSpace
+
+**Developer:** Deepika T.
+
+---
+
+⭐ If you find this project useful, consider giving this repository a star!
+
